@@ -1,0 +1,31 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+    --brand-black: #0D0D0D;
+    --brand-red: #c21e23;
+    --brand-white: #ffffff;
+    --brand-dark-gray: #1a1a1a;
+}
+
+[x-cloak] { display: none !important; }
+
+body {
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    @apply bg-[#0D0D0D] text-white;
+}
+
+.btn-primary {
+    @apply bg-[#c21e23] hover:bg-[#a0181d] text-white py-3 px-8 rounded-lg transition-all duration-300 text-[15px];
+}
+
+.btn-secondary {
+    @apply bg-transparent hover:bg-white/10 border border-white/30 text-white py-3 px-8 rounded-lg transition-all duration-300 text-[15px];
+}
+
+.nav-link {
+    @apply text-gray-300 hover:text-white transition-colors text-[15px] font-normal;
+}
+
